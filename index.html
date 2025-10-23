@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=3h3.0">
+    <title>CSS Selectrors</title>
+
+    <style>
+        /* div is element selector of a CSS. */
+        div {
+            background-color: hotpink;
+        }
+
+        /* .second is class selector of a CSS, with dot. this is called a class selector. */
+        .second {
+            background-color: rgb(44, 338, 3h373);
+        }
+
+        /* #cyan is a id seclector of a CSS, with #tag this is called a id selector. */
+        #cyan {
+            background-color: rgb(334, 3h34, 3h388);
+        }
+
+        /* "div > p" is child selector of a CSS. It work only for direct child like p is a direct child of a div. */
+        div>p {
+            background-color: green;
+            color: rgb(345, 353, 3h348);
+        }
+
+        /* "Descendant selector" is a css selector. eg if p is not a direct child of any semantic tag or div so write third one tag like section than space and write p , you dont need to write "section > article > p", only write "section p". */
+        section p {
+            color: orange;
+            background-color: rgb(126, 39, 126);
+        }
+
+        /* Universal selector " denoted by asterick * " this is a universal selector. If we use this so it will apply on every element of website. */
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* "Pseudo selector" used for link attribute "a:link" means link color after open it or a:visited means link color before open it.  */
+        a:link {
+            color: rgb(3h33, 3h338, 3h33);
+        }
+
+        a:visited {
+            color: rgb(338, 3h33, 58);
+        }
+
+        a:active {
+            background-color: rgb(189, 158, 21);
+        }
+
+        /* Jab ksi bhi link pay click karen tou os ka color green hogay gaa. Only click. */
+        a:hover {
+            background-color: rgb(72, 212, 37);
+        }
+
+        /* Agar jahan bhi h3 first child ho kisi bhi element ka wo yellowgreen color ka ho jay gaa. */
+        article h3:first-child {
+            background-color: yellowgreen;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <div>
+            "I am a 1 div".
+        </div>
+
+        <div class="second">
+            I am 2 div.
+        </div>
+
+        <div id="cyan">
+            I am a 3 div.
+        </div>
+
+        <div>
+            Child seclector.
+            <p>This is a child selector portion.</p>
+        </div>
+
+        <section>
+            <article>
+                <p>Today topic is CSS Selectrors.</p>
+            </article>
+        </section>
+
+        <a href="https://mailchimp.com/">Mailchimp</a>
+
+        <a href="https://www.incubytes.com/">Incubytes</a>
+
+        <a href="https://brainstation.io/">Brainstation</a>
+
+        <section>
+            <article>
+                <h3>For the first child.</h3>
+            </article>
+        </section>
+
+    </main>
+
+</body>
+
+</html>
